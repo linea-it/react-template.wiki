@@ -1,5 +1,5 @@
 - Estilos globais de aplicações devem ficar em [/src/theme/MaterialTheme.js](https://github.com/linea-it/react-template/blob/master/src/theme/MaterialTheme.js)
-- Caso existe a necessidade de criação de um estilo específico que não será mais utilizado utilizar o padrão inline
+- Para a criação de um estilo específico que não será padrão de mais do que uma aplicação utilizar o padrão inline
 
 e.g.:
 
